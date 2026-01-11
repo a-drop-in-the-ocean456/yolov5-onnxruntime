@@ -1,0 +1,4 @@
+/home/liang/桌面/yolov5-onnxruntime/build/CMakeFiles/rebuild_cache.dir
+/home/liang/桌面/yolov5-onnxruntime/build/CMakeFiles/edit_cache.dir
+/home/liang/桌面/yolov5-onnxruntime/build/CMakeFiles/camera_detector.dir
+/home/liang/桌面/yolov5-onnxruntime/build/CMakeFiles/yolo_ort.dir
